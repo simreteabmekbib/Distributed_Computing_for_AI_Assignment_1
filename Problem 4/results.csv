@@ -1,0 +1,12 @@
+impl,threads,time
+serial,1,1.789895
+pthreads,1,1.824974
+pthreads,2,0.933219
+pthreads,4,0.936360
+pthreads,8,0.987547
+pthreads,16,0.945021
+openmp,1,1.787647
+openmp,2,0.925160
+openmp,4,0.940186
+openmp,8,0.966335
+openmp,16,0.971832

@@ -1,0 +1,352 @@
+=== STREAM: 1 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 1
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1739 microseconds.
+   (= 1739 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       15443.3009       0.0022       0.0021       0.0023
+Scale:      11882.9330       0.0028       0.0027       0.0030
+Add:        12641.3784       0.0040       0.0038       0.0042
+Triad:      12830.7050       0.0040       0.0037       0.0042
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 2 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 2
+Number of Threads requested = 2
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2166 microseconds.
+   (= 2166 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       18181.7567       0.0019       0.0018       0.0021
+Scale:      13098.2461       0.0027       0.0024       0.0031
+Add:        13609.5851       0.0039       0.0035       0.0044
+Triad:      13885.5502       0.0038       0.0035       0.0043
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 4 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads requested = 4
+Number of Threads requested = 4
+Number of Threads requested = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2561 microseconds.
+   (= 2561 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       17408.2656       0.0033       0.0018       0.0058
+Scale:      12633.4458       0.0040       0.0025       0.0060
+Add:        13082.5000       0.0052       0.0037       0.0075
+Triad:      13340.8384       0.0050       0.0036       0.0077
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 8 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2090 microseconds.
+   (= 2090 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       16948.8228       0.0021       0.0019       0.0025
+Scale:      12106.9572       0.0030       0.0026       0.0041
+Add:        12983.7864       0.0040       0.0037       0.0045
+Triad:      13054.5060       0.0040       0.0037       0.0044
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 16 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1895 microseconds.
+   (= 1895 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       16666.7985       0.0021       0.0019       0.0029
+Scale:      12346.4013       0.0027       0.0026       0.0030
+Add:        12972.9101       0.0038       0.0037       0.0040
+Triad:      12885.7266       0.0039       0.0037       0.0042
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 1 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 1
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1774 microseconds.
+   (= 1774 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       16318.2648       0.0020       0.0020       0.0021
+Scale:      12236.0952       0.0027       0.0026       0.0030
+Add:        12763.1921       0.0039       0.0038       0.0042
+Triad:      12641.3784       0.0040       0.0038       0.0044
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 2 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 2
+Number of Threads requested = 2
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1768 microseconds.
+   (= 1768 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       18110.6096       0.0019       0.0018       0.0025
+Scale:      13135.4206       0.0025       0.0024       0.0026
+Add:        13941.3193       0.0035       0.0034       0.0036
+Triad:      14027.7726       0.0036       0.0034       0.0039
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 4 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads requested = 4
+Number of Threads requested = 4
+Number of Threads requested = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1749 microseconds.
+   (= 1749 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       17758.3657       0.0020       0.0018       0.0031
+Scale:      12702.7946       0.0026       0.0025       0.0031
+Add:        13226.8965       0.0041       0.0036       0.0070
+Triad:      13479.2844       0.0039       0.0036       0.0059
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 8 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+Number of Threads requested = 8
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1894 microseconds.
+   (= 1894 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       17093.4447       0.0020       0.0019       0.0022
+Scale:      12312.4234       0.0029       0.0026       0.0031
+Add:        12725.2760       0.0041       0.0038       0.0045
+Triad:      12426.0333       0.0042       0.0039       0.0051
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
+=== STREAM: 16 OpenMP Threads ===
+-------------------------------------------------------------
+This system uses 8 bytes per DOUBLE PRECISION word.
+-------------------------------------------------------------
+Array size = 2000000, Offset = 0
+Total memory required = 45.8 MB.
+Each test is run 10 times, but only
+the *best* time for each is used.
+-------------------------------------------------------------
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+Number of Threads requested = 16
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 1855 microseconds.
+   (= 1855 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function      Rate (MB/s)   Avg time     Min time     Max time
+Copy:       16685.4460       0.0020       0.0019       0.0024
+Scale:      12223.8368       0.0028       0.0026       0.0029
+Add:        12875.8373       0.0039       0.0037       0.0041
+Triad:      13259.1275       0.0039       0.0036       0.0042
+-------------------------------------------------------------
+Solution Validates
+-------------------------------------------------------------
+
